@@ -1,5 +1,5 @@
 {
-  "generiert_am": "2026-12-18 23:21:38 UTC",
+  "generiert_am": "2026-12-19 03:58:22 UTC",
   "quellen": {
     "mapraz_parc": {
       "url": "https://www.mapraz-parc.ch/louez-votre-appartement-a-mapraz-parc-1413",
@@ -25,7 +25,7 @@
       "flaeche": 106.0,
       "preis_chf": 770000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Frei",
+      "status_roh": "General_website_free",
       "status": "Frei"
     },
     {
@@ -37,7 +37,7 @@
       "flaeche": 66.0,
       "preis_chf": 520000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Reserviert",
+      "status_roh": "General_website_reserved",
       "status": "Reserviert"
     },
     {
@@ -49,7 +49,7 @@
       "flaeche": 86.0,
       "preis_chf": 630000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Verkauft",
+      "status_roh": "General_website_sold",
       "status": "Verkauft"
     },
     {
@@ -61,7 +61,7 @@
       "flaeche": 106.6,
       "preis_chf": 760000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Verkauft",
+      "status_roh": "General_website_sold",
       "status": "Verkauft"
     },
     {
@@ -73,7 +73,7 @@
       "flaeche": 78.0,
       "preis_chf": 560000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Verkauft",
+      "status_roh": "General_website_sold",
       "status": "Verkauft"
     },
     {
@@ -85,7 +85,7 @@
       "flaeche": 105.0,
       "preis_chf": 780000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Verkauft",
+      "status_roh": "General_website_sold",
       "status": "Verkauft"
     },
     {
@@ -97,7 +97,7 @@
       "flaeche": 106.0,
       "preis_chf": 770000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Verkauft",
+      "status_roh": "General_website_sold",
       "status": "Verkauft"
     },
     {
@@ -109,7 +109,7 @@
       "flaeche": 78.6,
       "preis_chf": 570000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Verkauft",
+      "status_roh": "General_website_sold",
       "status": "Verkauft"
     },
     {
@@ -121,7 +121,7 @@
       "flaeche": 105.2,
       "preis_chf": 790000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Verkauft",
+      "status_roh": "General_website_sold",
       "status": "Verkauft"
     },
     {
@@ -133,7 +133,7 @@
       "flaeche": 104.1,
       "preis_chf": 710000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Verkauft",
+      "status_roh": "General_website_sold",
       "status": "Verkauft"
     },
     {
@@ -145,7 +145,7 @@
       "flaeche": 78.0,
       "preis_chf": 550000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Verkauft",
+      "status_roh": "General_website_sold",
       "status": "Verkauft"
     },
     {
@@ -157,7 +157,7 @@
       "flaeche": 105.0,
       "preis_chf": 760000,
       "preis_einheit": "CHF Kaufpreis",
-      "status_roh": "Frei",
+      "status_roh": "General_website_free",
       "status": "Frei"
     }
   ]
